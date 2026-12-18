@@ -1,0 +1,32 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Datasets - never upload
+/data/
+/data_backup/
+
+# Old model
+/models/tomato_disease_model.keras
+
+# Training outputs
+outputs/
+*.log
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini   
+/test_environment.py
